@@ -52,4 +52,6 @@ You can also put the two keys in `.streamlit/secrets.toml`. That file is in `.gi
 
 ## Author
 
+<a href="https://github.com/MrRajput007"><img src="https://raw.githubusercontent.com/MrRajput007/MrRajput007/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
+
 **Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007) · mr.subhadip.pal@gmail.com
