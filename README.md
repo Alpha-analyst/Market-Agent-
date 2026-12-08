@@ -24,7 +24,7 @@ Query builder ──► Google Custom Search API ──► Parse results ──�
 ## Quick start
 
 ```bash
-git clone https://github.com/MrRajput007/Market-Agent-.git
+git clone https://github.com/Alpha-analyst/Market-Agent-.git
 cd Market-Agent-
 pip install -r requirements.txt
 
@@ -52,6 +52,6 @@ You can also put the two keys in `.streamlit/secrets.toml`. That file is in `.gi
 
 ## Author
 
-<a href="https://github.com/MrRajput007"><img src="https://raw.githubusercontent.com/MrRajput007/MrRajput007/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
+<a href="https://github.com/Alpha-analyst"><img src="https://raw.githubusercontent.com/Alpha-analyst/Alpha-analyst/main/assets/avatar.png" width="60" align="left" style="margin-right:12px;border-radius:50%" alt="Subhadip Pal"></a>
 
-**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/MrRajput007) · mr.subhadip.pal@gmail.com
+**Subhadip Pal**, MBA (Business Analytics & Finance) · [GitHub](https://github.com/Alpha-analyst) · mr.subhadip.pal@gmail.com
