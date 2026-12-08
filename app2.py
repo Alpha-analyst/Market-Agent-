@@ -1,10 +1,13 @@
+import os
+
 import streamlit as st
 import requests
 from urllib.parse import urlencode
 
 # === GOOGLE API CONFIG ===
-API_KEY = "AIzaSyCnMy25Tcc6tGdpOqqEqsLOG0hLaTaHa3s"  # 🔒 Replace with your actual API key
-SEARCH_ENGINE_ID = "f17cf098c58f2407d"  # Replace with your Search Engine ID
+# Keys are read from environment variables (or .streamlit/secrets.toml), never hard-coded.
+API_KEY = os.getenv("GOOGLE_API_KEY") or st.secrets.get("GOOGLE_API_KEY", "")
+SEARCH_ENGINE_ID = os.getenv("SEARCH_ENGINE_ID") or st.secrets.get("SEARCH_ENGINE_ID", "")
 
 # === SEARCH FUNCTION ===
 def search_companies(query):
