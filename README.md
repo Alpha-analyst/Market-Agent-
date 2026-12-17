@@ -1,5 +1,7 @@
 # Market Agent: Competitor Intelligence Scanner
 
+> This project is **Episode 4: Who else is in this market?** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-market-agent), my portfolio told as a manga.
+
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
